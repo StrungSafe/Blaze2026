@@ -7,7 +7,7 @@ import {
   ArrowUp,
   ArrowUpRight,
 } from "lucide-react";
-import { SiGithub } from "react-icons/si";
+import { SiGithub, SiTelegram } from "react-icons/si";
 
 import xogridlogo from "../assets/images/xogridlogo.png";
 
@@ -259,6 +259,7 @@ function Footer() {
           </p>
 
           <div className="flex flex-wrap items-center gap-4 2xl:gap-6">
+            {/* GitHub */}
             <a
               href="https://github.com/XOGrid-Cash/Blaze2026_XOGrid"
               target="_blank"
@@ -268,6 +269,18 @@ function Footer() {
               className="xogrid-footer-social 2xl:!h-11 2xl:!w-11"
             >
               <SiGithub size={17} />
+            </a>
+
+            {/* Telegram */}
+            <a
+              href="https://t.me/+0Is_XIPcHU8xOWUx"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="XOGrid Telegram"
+              title="Telegram"
+              className="xogrid-footer-social 2xl:!h-11 2xl:!w-11"
+            >
+              <SiTelegram size={17} />
             </a>
 
             <Link
