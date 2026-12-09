@@ -17,7 +17,6 @@ import RequireWallet from "./components/RequireWallet";
 import NotFoundPage from "./components/NotFoundPage";
 import { useHasAdminToken } from "./hub/admin";
 
-import TopBanner from "./components/TopBanner";
 import ConnectWalletModal from "./components/ConnectWalletModal";
 import SigningPrompt from "./components/SigningPrompt";
 import { WalletProvider, useWallet } from "./hub/WalletContext";
@@ -116,7 +115,7 @@ function App() {
 
   return (
     <WalletProvider>
-      <TopBanner />
+    
 
       <Routes>
         {/* Public landing page */}
